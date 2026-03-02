@@ -11,10 +11,8 @@ SIMPLIFICADO: Usa serialização nativa do LangChain para extrair prompts.
 
 import os
 import sys
-from pathlib import Path
 from dotenv import load_dotenv
-from langchain import hub
-from utils import save_yaml, check_env_vars, print_section_header
+from utils import save_yaml
 from langsmith import Client
 from langchain_core.prompts import ChatPromptTemplate
 
@@ -30,10 +28,9 @@ def pull_prompts_from_langsmith():
         include_model=True,
     )
 
-    # Salvar o prompt conforme solicitado
-    print_section_header("Salvando Prompt")
-    save_yaml(prompt.dict(), "prompts/raw_prompts.yml")
-    print("✅ Prompt salvo com sucesso em prompts/raw_prompts.yml")
+    save_yaml(prompt.to_json(), "prompts/raw_prompts.yml")
+
+    print("Prompt salvo")
 
 
 def main():

@@ -8,6 +8,7 @@ import json
 from typing import Dict, Any, Optional
 from pathlib import Path
 from dotenv import load_dotenv
+from langchain_core.load.serializable import SerializedConstructor
 
 load_dotenv()
 
@@ -37,7 +38,7 @@ def load_yaml(file_path: str) -> Optional[Dict[str, Any]]:
         return None
 
 
-def save_yaml(data: Dict[str, Any], file_path: str) -> bool:
+def save_yaml(data: Dict[str, Any] | SerializedConstructor, file_path: str) -> bool:
     """
     Salva dados em arquivo YAML.
 
