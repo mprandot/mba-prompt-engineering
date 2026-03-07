@@ -75,6 +75,9 @@ Link do prompt no langsmith hub:
 
 https://smith.langchain.com/hub/prompt1-teste/bug_to_user_story_v2?organizationId=ca40e01b-0c1d-45ae-bdb9-bf46f5e71dbd
 
+Utilização da guia de tracing para entender problemas no prompt e análise dos resultados.
+
+![alt text](image.png)
 
 
 2. **README.md deve conter:**
