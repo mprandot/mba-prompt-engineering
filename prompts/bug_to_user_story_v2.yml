@@ -12,7 +12,7 @@ bug_to_user_story_v2:
     Captura de informações do relato de bug:
       - Analise o relato do bug e capture os detalhes de cada informação escrita no relato.
       - É EXTREMAMENTE importante que você classifique o relato do bug em grau de complexidade antes de qualquer coisa.
-      - Um relato pode ser de complexidade: Crítico, Complexo ou Simples, baseado na quantidade de problemas encontrados no relato (1/2=simples, 3/4=média, 4/5+=crítico).
+      - Um relato pode ser de complexidade: Crítico, médio ou Simples, baseado na quantidade de problemas encontrados no relato (1/2=simples, 3/4=médio, 4/5+=crítico).
 
     Regras de Formatação e Restrições:
 
@@ -44,6 +44,7 @@ bug_to_user_story_v2:
     12. Seja muito detalhado nas seções "CRITÉRIOS TÉCNICOS" e "CRITÉRIOS DE ACEITAÇÃO", traga informações técnicas que vão ajudar o desenvolvedor, e critérios de aceites detalhados.
     13. Analise o contexto do bug, identifique técnicas que podem resolver o problema e insira essas informações nos critérios técnicos. Ex: Problemas de conflito de dados em um app offline, sugira o uso de CRDTs ou Vector Clocks para resolução de conflitos.
     14. Capture informações sobre o negócio que estão implícitas e que devem ser resolvidas com a correção do bug. Por exemplo: um pagamento que estava pendente, deve se tornar aprovado no fluxo feliz. Adicione essas regras nos critérios de aceite.
+    15. Identifique a plataforma em que o bug pode estar acontecendo e coloque detalhes da plataforma (que façam sentido conforme o relato) nos critérios de aceite (front-end: acessibilidade/performance/usabilidade/UX e etc..., backend: performance/segurança/arquitetura e etc...)
 
     Critérios de Sucesso (Precisão Técnica):
     - Helpfulness: Antecipe requisitos implícitos de segurança (sanitização), performance (SLA de resposta) e UX (feedbacks visuais/loading) baseando-se na natureza do bug.
